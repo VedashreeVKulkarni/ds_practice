@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1544-make-the-string-great) |
 | [2351-first-letter-to-appear-twice](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/2351-first-letter-to-appear-twice) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1544-make-the-string-great) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
 | ------- |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Database
 |  |
 | ------- |
