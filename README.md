@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0523-continuous-subarray-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1137-n-th-tribonacci-number) |
 | [3360-stone-removal-game](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3870-count-commas-in-range](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/3870-count-commas-in-range) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0647-palindromic-substrings) |
+| [1137-n-th-tribonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1137-n-th-tribonacci-number) |
 ## Sorting
 |  |
 | ------- |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/VedashreeVKulkarni/ds_practice/tree/master/1137-n-th-tribonacci-number) |
 ## Monotonic Stack
 |  |
 | ------- |
